@@ -1,0 +1,85 @@
+.ep-list__wrapper {
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.ep-list {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ep-list__th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.ep-list__row {
+  transition: background 0.1s;
+}
+
+.ep-list__row:hover {
+  background: #f9fafb;
+}
+
+.ep-list__row:not(:last-child) .ep-list__cell {
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.ep-list__cell {
+  padding: 12px 16px;
+  color: #374151;
+  vertical-align: middle;
+}
+
+.ep-list__cell--id {
+  color: #9ca3af;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.ep-list__cell--actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.ep-list__save-btn {
+  padding: 4px 12px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.ep-list__save-btn:hover:not(:disabled) {
+  background: #4f46e5;
+}
+
+.ep-list__save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ep-list__empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+  border: 1px dashed #d1d5db;
+  border-radius: 10px;
+}

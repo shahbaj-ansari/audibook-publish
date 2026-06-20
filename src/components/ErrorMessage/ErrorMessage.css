@@ -1,0 +1,36 @@
+.error-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 12px;
+  text-align: center;
+}
+
+.error-message__icon {
+  font-size: 32px;
+  color: #dc2626;
+}
+
+.error-message__text {
+  color: #374151;
+  font-size: 15px;
+  max-width: 400px;
+}
+
+.error-message__retry {
+  margin-top: 4px;
+  padding: 8px 20px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.error-message__retry:hover {
+  background: #4f46e5;
+}

@@ -1,0 +1,40 @@
+export const BOOK_STATUS = {
+  DRAFT: 'DRAFT',
+  PUBLISHED: 'PUBLISHED',
+  REJECTED: 'REJECTED',
+  IN_REVIEW: 'IN_REVIEW',
+  PARTIALLY_PUBLISHED: 'PARTIALLY_PUBLISHED',
+};
+
+export const EPISODE_STATUS = {
+  DRAFT: 'DRAFT',
+  PUBLISHED: 'PUBLISHED',
+  REJECTED: 'REJECTED',
+  IN_REVIEW: 'IN_REVIEW',
+};
+
+export const STATUS_COLORS = {
+  DRAFT: { bg: '#f3f4f6', text: '#6b7280' },
+  PUBLISHED: { bg: '#dcfce7', text: '#16a34a' },
+  REJECTED: { bg: '#fee2e2', text: '#dc2626' },
+  IN_REVIEW: { bg: '#fef9c3', text: '#ca8a04' },
+  PARTIALLY_PUBLISHED: { bg: '#dbeafe', text: '#2563eb' },
+};
+
+export const VALID_BOOK_TRANSITIONS = {
+  DRAFT: ['IN_REVIEW', 'PUBLISHED'],
+  IN_REVIEW: ['PUBLISHED', 'REJECTED', 'DRAFT'],
+  PUBLISHED: ['DRAFT'],
+  REJECTED: ['DRAFT', 'IN_REVIEW'],
+  PARTIALLY_PUBLISHED: ['PUBLISHED', 'DRAFT'],
+};
+
+export const VALID_EPISODE_TRANSITIONS = {
+  DRAFT: ['IN_REVIEW', 'PUBLISHED'],
+  IN_REVIEW: ['PUBLISHED', 'REJECTED', 'DRAFT'],
+  PUBLISHED: ['DRAFT'],
+  REJECTED: ['DRAFT', 'IN_REVIEW'],
+};
+
+export const ALL_BOOK_STATUSES = Object.values(BOOK_STATUS);
+export const ALL_EPISODE_STATUSES = Object.values(EPISODE_STATUS);
